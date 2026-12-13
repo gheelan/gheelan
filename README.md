@@ -1,6 +1,6 @@
 <H2>Hello, I'm Greg Heelan &#128075;</H2>
 
-<p>I have worked as a Software Engineer at Ideagen for the last 2 years. I am currently located in Portland, OR &#127748. I'm most experienced in backend development and I'm excited by contributing to software that improves people's lives!
+<p>I am a backend software engineer at Ideagen with 6 years of industry experience. Specifically, I mostly work on enterprise level Java applications, building internal tools and APIs for search. I am currently located in Vermont &#127748. I'm excited by contributing to software that improves people's lives!
 
 Company Github profile at Ideagen is: gheelan1
 
